@@ -1,0 +1,88 @@
+2025-01-21 13:27:48 INFO  HelloSpark:244 - Information logged by Logger 
+2025-01-21 13:28:40 INFO  HelloSpark:244 - Information logged by Logger 
+2025-01-21 13:28:40 WARN  HelloSpark:244 - Warning logged by Logger
+2025-01-21 14:27:22 INFO  pyspark-shell:244 - app.author=Dhanu
+spark.app-name=HelloSpark
+spark.app.id=local-1737449841932
+spark.app.name=pyspark-shell
+spark.app.startTime=1737449841488
+spark.app.submitTime=1737449841327
+spark.driver.extraJavaOptions=-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false -Dlog4j.configuration=file:log4j.properties -Dspark.yarn.app.container.log.dir=app-logs -Dlogfile.name=hello-spark
+spark.driver.host=192.168.80.13
+spark.driver.port=56791
+spark.executor.extraJavaOptions=-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false
+spark.executor.id=driver
+spark.master=local[3]
+spark.rdd.compress=True
+spark.serializer.objectStreamReset=100
+spark.submit.deployMode=client
+spark.submit.pyFiles=
+spark.ui.showConsoleProgress=true
+spark.yarn.app.container.log.dir=app-logs
+2025-01-21 14:27:22 INFO  pyspark-shell:244 - Information logged by Logger 
+2025-01-21 14:27:22 WARN  pyspark-shell:244 - Warning logged by Logger
+2025-01-21 14:53:20 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 14:53:22 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 14:53:50 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 14:53:52 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 14:55:40 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 14:55:42 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 18:20:09 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 18:20:11 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 18:21:41 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 18:22:08 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 18:23:22 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 18:23:25 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 18:24:09 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 18:24:12 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 18:57:09 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 18:57:45 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 18:57:48 INFO  pyspark-shell:244 - [[San Francisco, 6], [Chicago, 5], [Seattle, 3], [New York, 6]]
+2025-01-21 19:02:34 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 19:02:38 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 19:02:55 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 19:02:57 INFO  pyspark-shell:244 - [[Chicago, 5], [Seattle, 1], [New York, 4], [San Francisco, 1]]
+2025-01-21 19:35:10 INFO  pyspark-shell:244 - Completed the Hellospark  !! 
+2025-01-21 19:39:33 INFO  pyspark-shell:244 - Started HelloSpark !!  
+2025-01-21 19:39:36 INFO  pyspark-shell:244 - [[Chicago, 5], [Seattle, 1], [New York, 4], [San Francisco, 1]]
+2025-01-26 08:40:57 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 18:01:25 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 18:05:11 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 18:05:35 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 18:06:19 INFO  Spark Data Sink:244 - Num of partitions while writing .. 1
+2025-01-27 18:22:12 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 18:26:29 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 19:58:54 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 20:06:53 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 20:08:26 INFO  SparkSQL:244 - SparkSQL demo is demoed !!
+2025-01-27 20:08:45 INFO  Spark Data Sink:244 - Num of partitions while writing .. 1
+2025-01-27 20:09:04 INFO  Spark Data Sink:244 - Num of partitions while writing .. 1
+2025-01-27 20:37:57 INFO  Spark Data Sink:244 - Num of partitions while writing .. 1
+2025-01-27 20:45:28 INFO  Spark Data Sink:244 - Num of partitions while writing .. 1
+2025-01-27 20:45:28 INFO  Spark Data Sink:244 -  None
+2025-01-27 20:46:15 INFO  Spark Data Sink:244 - Num of partitions while writing .. 1
+2025-01-27 21:16:51 INFO  Spark Data Sink:244 - Num of partitions while writing .. 3
+2025-01-27 21:19:25 INFO  Spark Data Sink:244 - Num of partitions while writing .. 3
+2025-01-27 21:19:57 INFO  Spark Data Sink:244 - Num of partitions while writing .. 3
+2025-01-27 21:20:54 INFO  Spark Data Sink:244 - Num of partitions while writing .. 3
+2025-01-28 08:07:49 INFO  Spark SQL Table:244 - Tables list [Table(name='emp_data', catalog='spark_catalog', namespace=['emp'], description=None, tableType='MANAGED', isTemporary=False)]
+2025-02-11 18:17:54 INFO  Spark SQL Table:244 - Tables list [Table(name='emp_data', catalog='spark_catalog', namespace=['emp'], description=None, tableType='MANAGED', isTemporary=False)]
+2025-02-11 18:27:13 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:28:37 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:29:42 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:30:40 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:31:29 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:51:14 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:52:11 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:52:11 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:52:11 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:52:53 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:52:53 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:52:54 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:53:43 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:54:07 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:54:07 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:54:08 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:54:36 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:54:36 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-11 18:54:37 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
