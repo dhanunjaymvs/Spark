@@ -86,3 +86,21 @@ spark.yarn.app.container.log.dir=app-logs
 2025-02-11 18:54:36 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
 2025-02-11 18:54:36 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
 2025-02-11 18:54:37 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-17 09:56:53 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-17 09:56:53 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-17 09:56:53 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-17 09:57:51 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-17 10:10:23 INFO  RowDemo:244 - Calling to_data_def(DataFrame[ID: string, EventDate: string],M/d/y,EventDate)
+2025-02-19 11:11:58 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:19:02 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:19:37 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:21:50 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:23:23 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:23:43 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:25:09 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:27:25 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:27:27 INFO  RowDemo:244 - UDF Registering as SQL Function ... !  
+2025-02-19 11:27:27 INFO  RowDemo:244 - [parse_gender_udf, null, null, N/A., org.apache.spark.sql.UDFRegistration$$Lambda/0x0000007001fd14a0, true]
+2025-02-19 11:29:30 INFO  RowDemo:244 - UDF Registering ... ! 
+2025-02-19 11:29:32 INFO  RowDemo:244 - UDF Registering as SQL Function ... !  
+2025-02-19 11:29:32 INFO  RowDemo:244 - [parse_gender_sql_udf, null, null, N/A., org.apache.spark.sql.UDFRegistration$$Lambda/0x0000007001fd14a0, true]
